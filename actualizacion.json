@@ -1,1 +1,347 @@
-{"version": "19.4.117", "posVersion": "2.0.168", "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.117-pos2.0.168/SACFIN_19.4.117_POS_2.0.168.zip", "sha256": "25D45020CAF50918F9D1E98ED76A6DBF1B06FC35F21BEEF9B38853B31B57F264", "notes": "Versi\u00f3n 2026.12.30.2 de SACFINPRO (SACFIN 19.4.117, SACFIN POS 2.0.168): buscadores de cliente, proveedor y producto en los reportes; reportes de ventas por la fecha original de la factura; anticipos a proveedores nacionales e internacionales; conciliaci\u00f3n de tarjetas nueva, con los cobros del punto de venta; notas de cr\u00e9dito por descuento sin clave y con IVA desglosado opcional; cierre de caja del punto de venta directo.", "provider": "GitHub", "ftpUseTls": false}
+{
+ "version": "19.4.120",
+ "posVersion": "2.0.170",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/SACFIN_19.4.120_POS_2.0.170.zip",
+ "sha256": "FE8E0240819B94AF9CD6B6AD389E43E9CC504E130CA796B8A062FE79D5D55D74",
+ "notes": "Versi\u00f3n 2026.12.30.4 de SACFINPRO (SACFIN 19.4.120, SACFIN POS 2.0.170): conciliaci\u00f3n de tarjetas nueva; promociones por sucursal; reporte de inventario por presentaciones; anticipos de clientes; formatos del RIDE renovados; cambio de banco en Pagos por lotes; pedidos y cr\u00e9ditos del punto de venta. Instale primero el servidor.",
+ "provider": "GitHub",
+ "ftpUseTls": false,
+ "filesVersion": "2026.12.30.4",
+ "packages": [
+  {
+   "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/archivos_varios_0A739D57C2A1.zip",
+   "sha256": "0A739D57C2A1F0E0FBF0A8FD697F102600F8749297369A566E41AF83C34F8560",
+   "files": [
+    {
+     "path": "pdfiumreport.app",
+     "sha256": "270006434B4962BC2C6D36AA5370DA3646EB5F3182E10111D18D4F626D8C7E73",
+     "required": true
+    },
+    {
+     "path": "Images\\cinta\\vtm_app.png",
+     "sha256": "C5F68B211AA29DF8B1478B4CE8C0F6574957A1178C5E65333D3CE063D056B841"
+    },
+    {
+     "path": "Images\\cinta\\vtm_asociado.png",
+     "sha256": "12F7610B74F017A2F99C754D5CE89E12A932405EBB0C9BF37852B53E6721E3A4"
+    },
+    {
+     "path": "Images\\cinta\\vtm_balanza.png",
+     "sha256": "A916DC93F891F9FEB28D6EB3EB84DA29FDD6C3BB6E1A1256753F53CCDDF2DC8F"
+    },
+    {
+     "path": "Images\\cinta\\vtm_cliente.png",
+     "sha256": "820E23B8C96CF6326D146CA9403B0794F07CB970799488B137A0647DA061BE68"
+    },
+    {
+     "path": "Images\\cinta\\vtm_cobros.png",
+     "sha256": "D167503F9C9E9F46AB310ED6703FCEC191020273CF6E63997CA612A377EA8BC6"
+    },
+    {
+     "path": "Images\\cinta\\vtm_corte.png",
+     "sha256": "E76324497E3A2FD755404706AFD0AF305FD3A09D521DF4DABB52AE6A59C8F301"
+    },
+    {
+     "path": "Images\\cinta\\vtm_guia.png",
+     "sha256": "2BC0DCED19EFF1843464793C00183C047522B2E60BA6F460919E3A5087F32A88"
+    },
+    {
+     "path": "Images\\cinta\\vtm_historial.png",
+     "sha256": "36836845D5EB200ED3013B6B41649F9E126995C6C78358599A0FBD392584889E"
+    },
+    {
+     "path": "Images\\cinta\\vtm_impresoras.png",
+     "sha256": "A611C4B74721140066BD81394115D46EDCA28216A67DE9088D169FA80B4FAD27"
+    },
+    {
+     "path": "Images\\cinta\\vtm_indicaciones.png",
+     "sha256": "5EA8BD9182B8380CA16E478EA721EE03B49AC005522BACDCB8DA420498CB1DF1"
+    },
+    {
+     "path": "Images\\cinta\\vtm_infoadicional.png",
+     "sha256": "B0769BD716849295D668620EB3056AC9BE79F8A7CF8A393C27009882422CBCEA"
+    },
+    {
+     "path": "Images\\cinta\\vtm_lista.png",
+     "sha256": "A8C08F64A935E8E25CB756BE0B00A73989A59C9A86681436C2B3884599621114"
+    },
+    {
+     "path": "Images\\cinta\\vtm_moddat.png",
+     "sha256": "D15706F9810DE0A3B55A615235671161D10CC0D9377229F82FF27287E3DDC44D"
+    },
+    {
+     "path": "Images\\cinta\\vtm_opciones.png",
+     "sha256": "08F445432541AF009C67E8CC29B60086B5A1736A5AEEE75EBD8B32411A831FFB"
+    },
+    {
+     "path": "Images\\cinta\\vtm_pagare.png",
+     "sha256": "AD75BC812CDD7B9D7E986D265248213C56F2C7AD51BFB1A54B41E8E5FDBE82FB"
+    },
+    {
+     "path": "Images\\cinta\\vtm_pedidos.png",
+     "sha256": "5F9454D6C748A1593725101B63B4E26A7324DFC6C3DBA78E72D24393EFDEA4D4"
+    },
+    {
+     "path": "Images\\cinta\\vtm_pesos.png",
+     "sha256": "5208BC3FF8934EB7A7420B764B780E1DD4DDCDF552C06DEA1772134C12F63F45"
+    },
+    {
+     "path": "Images\\cinta\\vtm_prendas.png",
+     "sha256": "D57C9DFB88C3EE8585A5ADC045F2B77D2A9CDB29BAEBBE7BA3E22C8E0B8FB1F3"
+    },
+    {
+     "path": "Images\\cinta\\vtm_propiedades.png",
+     "sha256": "845F3153DCA6972B89468FFC001473DCBE95254EE97D5CC11597539B7CD081A6"
+    },
+    {
+     "path": "Images\\cinta\\vtm_recauda.png",
+     "sha256": "AD494AC6AFD60A1A71F91138FF9CFD0D5AD848273A6CD427AEA460DF96766053"
+    },
+    {
+     "path": "Images\\cinta\\vtm_recetas.png",
+     "sha256": "EEFBA2AE49E1493B96A993C8FEAC286D960C252BAC26E46BCA318404103FEBEA"
+    },
+    {
+     "path": "Images\\cinta\\vtm_secadora.png",
+     "sha256": "A3264A6C7EE2CF4579B69666BADBAABB3D88F165C398AC5EAC3E337A278AE813"
+    },
+    {
+     "path": "Images\\cinta\\vtm_taller.png",
+     "sha256": "A04978770A324EE9503392E83981E40C82469AC5D408EA18CE955B3305368A3D"
+    },
+    {
+     "path": "Images\\cinta\\vtm_whatsapp.png",
+     "sha256": "EE9D3D7ECA373E66126B9C56A2867BFDFB0D36F09A33A3C6617C7461CC1EF54F"
+    },
+    {
+     "path": "soporte_ia\\acciones\\ejecutar.ps1",
+     "sha256": "F2F6E91AFF948375CB2C019C6D2064F3DFA3014A75E3C31915E83B62B3A77051"
+    },
+    {
+     "path": "soporte_ia\\acciones\\manifiesto.json",
+     "sha256": "AB08860119DF054740A41B62598CAECF1FFC1D987C7EA3BD4998C4C2E9C5F259"
+    },
+    {
+     "path": "soporte_ia\\acciones\\firma_publica.xml",
+     "sha256": "C209FE7554D39A222A814BFBDB3CA67CA5376B2B1D15D96753CE1C73B4BD5AE0"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-01.ps1",
+     "sha256": "5215AE37C591CFB4FDB17ACF8E90ACDA1F696FDE33E6F2CC68935E0298AA876B"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-02.ps1",
+     "sha256": "D2CB4B97EB36CE9A684994C203BB6E39E572A380F5EE26A94AF0BF445C0229CD"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-03.ps1",
+     "sha256": "A2EC0418B6FC33331B5CF64B84FB7771BE439DE5BA21FCB20737791FC4228317"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-06.ps1",
+     "sha256": "302D070B2D271D1DBAA26FE567BC1AF7BFC41A3032C3FDFDECEE1765F2AF088E"
+    },
+    {
+     "path": "soporte_ia\\acciones\\RED-01.ps1",
+     "sha256": "F2B725F00E7D23F1FC011FB14E78E96B6267D46D1CB5DB068A58C858FB30E2F2"
+    },
+    {
+     "path": "soporte_ia\\acciones\\DIS-01.ps1",
+     "sha256": "C16384E3D36C8B28C9E9CB7D658AD897CC275A257DB8AAA2BD1F2001FDAD5C23"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-04.ps1",
+     "sha256": "89A1DA805D78E09463A4482BA76CBCF86BC61DC851CED558EA4514992B2909C1"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-05.ps1",
+     "sha256": "19AD779B09A6BCD6EC06617D5B61FEE71B98C720E640F2D951528BD4373E1B4D"
+    },
+    {
+     "path": "soporte_ia\\acciones\\RED-02.ps1",
+     "sha256": "D4395DD02BE5D53312F1A73F083B718888D02B889B6421F5B305F8886898DA7E"
+    },
+    {
+     "path": "soporte_ia\\acciones\\DIS-02.ps1",
+     "sha256": "E5980C42117BB599D85E36E507CBA8AA71B06BB838B6328931CC64F493BBADC6"
+    },
+    {
+     "path": "soporte_ia\\acciones\\APP-01.ps1",
+     "sha256": "12E0DB5E7877E4F68E25402AB650027DE1A77322CFF29FD8E829498C01BD9B38"
+    },
+    {
+     "path": "soporte_ia\\acciones\\APP-02.ps1",
+     "sha256": "87613D5187E2A6BD1F2B2A8E4C7362FE143ECCA983270F497721757DFDA23589"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SAC-01.ps1",
+     "sha256": "5DED545F5856ABB69EECCE43CAF542F095308B25D4EB7EB79B43FC8FB7BBF1A6"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SAC-02.ps1",
+     "sha256": "9F5B2067BB3C33953A03F4ABC57779CE9587EA098707E885B40DF8336D1AD919"
+    },
+    {
+     "path": "soporte_ia\\acciones\\revision.ps1",
+     "sha256": "3A8AFE456FE9319148CF14696899A02760D31E74F3199F80FA4ECE0F0DA0A3A4"
+    },
+    {
+     "path": "soporte_ia\\acciones\\IMP-07.ps1",
+     "sha256": "FE2E6A3716955F89BFC417E4125CADA763078E8CE99063648135D818B5D6A4E7"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SRV-01.ps1",
+     "sha256": "511418177AB5FD90C3E05CB2221789C1A8B852DEB4A894947FC9246E95680FC9"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SRV-02.ps1",
+     "sha256": "15CD8D63A6D08B5B69AC63074EA63D0D2D065D30A3E87D979081ED5BC902E126"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SQL-01.ps1",
+     "sha256": "B69933F237C1CD33DCDCCBD456223BE389776100B0A115EC25445D686D19BFAD"
+    },
+    {
+     "path": "soporte_ia\\acciones\\SQL-02.ps1",
+     "sha256": "683499CE811D4B42B8D0DFD2097A7AE4B3BB368EDC4865C0D2E9C0988E4307A5"
+    },
+    {
+     "path": "soporte_ia\\acciones\\ODB-01.ps1",
+     "sha256": "A198A8EFB9D8882D9ABFFEF7E5F0129C6A4C32CA34A81E76B890E3D693F86A09"
+    },
+    {
+     "path": "soporte_ia\\acciones\\LOG-01.ps1",
+     "sha256": "5D56B1771AE991462668481E20677C56071B6AE2D3B3DC88303B1C68CE323DAE"
+    },
+    {
+     "path": "soporte_ia\\acciones\\DIA-01.ps1",
+     "sha256": "AB3B1EC1FD2062BAA162091286EB930107D233F833692414425E541C3236EA2B"
+    },
+    {
+     "path": "soporte_ia\\acciones\\DIA-02.ps1",
+     "sha256": "80AABDBFCED9DEBFC9B56CAAFE6C98153EE7032ED4C0CB3B5804517132350E6A"
+    },
+    {
+     "path": "reportes\\detacaja_a4.frx",
+     "sha256": "D2D4EF91BD7085329ED7C6B6A2F89485D0FA021571F530E9CDC09C9B59E92A97",
+     "keepLocal": true
+    },
+    {
+     "path": "reportes\\detacaja_a4.FRT",
+     "sha256": "E533343D903D413DC3C8FC38C78DEF8A26F78DE889F0BBD605B5912C1DAC6EFE",
+     "keepLocal": true
+    },
+    {
+     "path": "reportes\\recibo.frx",
+     "sha256": "756FE52B13D2C387228E79E34779A6E5EFDC461A4756747D38782B29BF3F6CEF",
+     "keepLocal": true
+    },
+    {
+     "path": "reportes\\recibo.FRT",
+     "sha256": "CAC9FC2C04CDD7C8DCB185518AC3EE7DCCC8D058424A298DF66975EF0F7131A5",
+     "keepLocal": true
+    },
+    {
+     "path": "sacfind2d.dll",
+     "sha256": "1CA4E57E2CC28BE9ABE9DDA0A3966AD2E60D1EA8EEAE8B8462FF929B9C7CC285",
+     "required": true
+    },
+    {
+     "path": "formatos_ride\\facturaelectronica15.frx",
+     "sha256": "E6F4C3C5C54D632208BD1B19938F5FC78A7474112D81BD3F3D57348A1C0F8240",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\facturaelectronica15.frt",
+     "sha256": "DE7E40030DE968CF2E03A5D74A7100B5685EB6FAA9E576E4E5426CA5F63E4DA8",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\notadecredito.frx",
+     "sha256": "137CD86E11598065D9038D33AAD723FA6967816DCAF10DD5DAB5AC65A5332469",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\notadecredito.frt",
+     "sha256": "9EC66D2E0E995BD2F5C60B05124D06B596460CC401F07421629FDD3E9DE103DA",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\notadedebito.frx",
+     "sha256": "F25C778A175942F5B1943F812E0D885672C81EF5C3F81F9CBAE19A543C766BDB",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\notadedebito.frt",
+     "sha256": "288AC440CD9081B3CE058CD643656491AC6876E042FF399DCDF605BDFFDE1A21",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\retensionelectronica.frx",
+     "sha256": "54FF1838F2CA6F6CB95E1783FD73AD3688BA4C50BD74F1D5313CFB2E8554EFF1",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\retensionelectronica.frt",
+     "sha256": "1E60854265D6AACCF5074AB82E18FBE163B2814F8040CBF8074FE9AEAD537DC8",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\guiasremisionpdf.frx",
+     "sha256": "8EBE54E6112EC15CB20736F7DA207A96295F56C1C71EAD55E1428307DE66DFEA",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\guiasremisionpdf.frt",
+     "sha256": "1B2C62C71FF446A8B461F37515B3EA78F168D1EABEB1583F35A67BA5938D5881",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\liquidacionelectronica.frx",
+     "sha256": "AB5986C9539606B7345BD0886C36B7FCAC2FDB0A3FF80E344CA422E628C71CBB",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\liquidacionelectronica.frt",
+     "sha256": "51E5FC44FA8739936912376DFCA5540A755D656B04AEB8A85B6E7E3627363002",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\facturaestadocuenta.frx",
+     "sha256": "1440D1139039B2C5D8F80B147A83AB61C913C8194573A870665C9F8E786A45BC",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\facturaestadocuenta.frt",
+     "sha256": "F61286F2381FA501739BEE699B68145A37E1414A6D0FC9073F4B598166E82293",
+     "keepLocal": true
+    },
+    {
+     "path": "formatos_ride\\anteriores.txt",
+     "sha256": "EC8390EDB051C42247B19C89F519A493ECDB186806B2A5305D3D75FDBA807968"
+    }
+   ]
+  },
+  {
+   "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/archivos_SacfinProAsiste_B0702F8A1CA2.zip",
+   "sha256": "B0702F8A1CA2050A253F022BA026F776C1CFDA99C59DDC6CCCA8E11AE1C57EB6",
+   "files": [
+    {
+     "path": "soporte_ia\\asiste\\SacfinProAsiste.exe",
+     "sha256": "FE647B8FDF453C8A82CAD90930D0FACD7924045288D75B6D5FA704860139D2EC",
+     "onlyIfMissing": true
+    }
+   ]
+  },
+  {
+   "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/archivos_webscraper-api_30920F73E2A5.zip",
+   "sha256": "30920F73E2A576A731EE47371A8A70BAD5DFA56ACD59A99519445833D0B9A9A2",
+   "files": [
+    {
+     "path": "webscraper-api.exe",
+     "sha256": "C45BB20DED1F01A8817FB2B03D3FA1FA6F80249CF0B069C6E47DFE733F2834C1"
+    }
+   ]
+  }
+ ]
+}
