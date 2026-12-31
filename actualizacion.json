@@ -1,16 +1,16 @@
 {
- "version": "19.4.124",
- "posVersion": "2.0.173",
- "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.124-pos2.0.173/SACFIN_19.4.124_POS_2.0.173.zip",
- "sha256": "EAEF0C0C686DF0BFB39757C6F6E1C4C4074DB2BBA4778A1E2927AED5D038C2C5",
- "notes": "Versi\u00f3n 2026.12.31.2 de SACFINPRO (SACFIN 19.4.124, SACFIN POS 2.0.173): aviso correcto cuando no se puede consultar la existencia en el punto de venta; buscador nuevo de notas de cr\u00e9dito; solo cuentas de gasto en los egresos de caja chica. Incluye todo lo de la 2026.12.31.1. Instale primero el servidor, con los turnos de caja cerrados.",
+ "version": "19.4.125",
+ "posVersion": "2.0.174",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/SACFIN_19.4.125_POS_2.0.174.zip",
+ "sha256": "B53D2FC653C112EBA86283ECF3EDE833956B1A07A5F243E46F1DF6011ED1E827",
+ "notes": "Versi\u00f3n 2026.12.31.3 de SACFINPRO (SACFIN 19.4.125, SACFIN POS 2.0.174): ventana nueva para las salidas de caja del punto de venta, con recibo, lista y reimpresi\u00f3n. Incluye todo lo de la 2026.12.31.2. Actualice primero la base del servidor, con los turnos de caja cerrados.",
  "provider": "GitHub",
  "ftpUseTls": false,
- "filesVersion": "2026.12.31.2",
+ "filesVersion": "2026.12.31.3",
  "packages": [
   {
-   "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/archivos_varios_0A739D57C2A1.zip",
-   "sha256": "0A739D57C2A1F0E0FBF0A8FD697F102600F8749297369A566E41AF83C34F8560",
+   "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/archivos_varios_C407417D3B98.zip",
+   "sha256": "C407417D3B982EC9BBEAEAE0E8BCB3594D2B86CEDCA69D0823D19F0035D6B084",
    "files": [
     {
      "path": "pdfiumreport.app",
@@ -239,6 +239,16 @@
     {
      "path": "reportes\\recibo.FRT",
      "sha256": "CAC9FC2C04CDD7C8DCB185518AC3EE7DCCC8D058424A298DF66975EF0F7131A5",
+     "keepLocal": true
+    },
+    {
+     "path": "reportes\\recibo_salida.frx",
+     "sha256": "6089FFA0C92F7C95516F7C59701D549A30EFF0DA3AF6D6E4A9C18980715D9FF6",
+     "keepLocal": true
+    },
+    {
+     "path": "reportes\\recibo_salida.FRT",
+     "sha256": "BADBE31AB61EC9D1BCC8FA173E5B994F702C9AA92D5E753DC89287961BFB5C7F",
      "keepLocal": true
     },
     {
