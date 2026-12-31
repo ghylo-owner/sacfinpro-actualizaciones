@@ -1,12 +1,12 @@
 {
- "version": "19.4.120",
- "posVersion": "2.0.170",
- "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/SACFIN_19.4.120_POS_2.0.170.zip",
- "sha256": "FE8E0240819B94AF9CD6B6AD389E43E9CC504E130CA796B8A062FE79D5D55D74",
- "notes": "Versi\u00f3n 2026.12.30.4 de SACFINPRO (SACFIN 19.4.120, SACFIN POS 2.0.170): conciliaci\u00f3n de tarjetas nueva; promociones por sucursal; reporte de inventario por presentaciones; anticipos de clientes; formatos del RIDE renovados; cambio de banco en Pagos por lotes; pedidos y cr\u00e9ditos del punto de venta. Instale primero el servidor.",
+ "version": "19.4.123",
+ "posVersion": "2.0.172",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.123-pos2.0.172/SACFIN_19.4.123_POS_2.0.172.zip",
+ "sha256": "E9BAF53F7DF602EE8E7585B0CB8A52F83C97923D154B1581FCBED24379D0FD3B",
+ "notes": "Versi\u00f3n 2026.12.31.1 de SACFINPRO (SACFIN 19.4.123, SACFIN POS 2.0.172): promociones en el punto de venta; correcci\u00f3n de retenciones; caja chica nueva; archivo del banco en la conciliaci\u00f3n de tarjetas; estado de cuenta del proveedor; plantillas de n\u00f3mina; correcciones de cobros, cierre de caja y existencias. Instale primero el servidor, con los turnos de caja cerrados.",
  "provider": "GitHub",
  "ftpUseTls": false,
- "filesVersion": "2026.12.30.4",
+ "filesVersion": "2026.12.31.1",
  "packages": [
   {
    "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.120-pos2.0.170/archivos_varios_0A739D57C2A1.zip",
