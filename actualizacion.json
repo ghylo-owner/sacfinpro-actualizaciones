@@ -1,12 +1,12 @@
 {
- "version": "19.4.125",
- "posVersion": "2.0.174",
- "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/SACFIN_19.4.125_POS_2.0.174.zip",
- "sha256": "B53D2FC653C112EBA86283ECF3EDE833956B1A07A5F243E46F1DF6011ED1E827",
- "notes": "Versi\u00f3n 2026.12.31.3 de SACFINPRO (SACFIN 19.4.125, SACFIN POS 2.0.174): ventana nueva para las salidas de caja del punto de venta, con recibo, lista y reimpresi\u00f3n. Incluye todo lo de la 2026.12.31.2. Actualice primero la base del servidor, con los turnos de caja cerrados.",
+ "version": "19.4.126",
+ "posVersion": "2.0.175",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.126-pos2.0.175/SACFIN_19.4.126_POS_2.0.175.zip",
+ "sha256": "9EC8F2EE85D8CE9BD2B164B6064F8E1FB419DDF73C44DF31696B43490D5696EE",
+ "notes": "Versi\u00f3n 2027.01.01.1 de SACFINPRO (SACFIN 19.4.126, SACFIN POS 2.0.175): el Asistente revisa por qu\u00e9 un comprobante no se autoriza en el SRI y dice c\u00f3mo corregirlo. Incluye todo lo de la 2026.12.31.3. Actualice primero la base del servidor, con los turnos de caja cerrados.",
  "provider": "GitHub",
  "ftpUseTls": false,
- "filesVersion": "2026.12.31.3",
+ "filesVersion": "2027.01.01.1",
  "packages": [
   {
    "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/archivos_varios_C407417D3B98.zip",
