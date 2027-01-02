@@ -1,12 +1,12 @@
 {
- "version": "19.4.126",
+ "version": "19.4.127",
  "posVersion": "2.0.175",
- "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.126-pos2.0.175/SACFIN_19.4.126_POS_2.0.175.zip",
- "sha256": "9EC8F2EE85D8CE9BD2B164B6064F8E1FB419DDF73C44DF31696B43490D5696EE",
- "notes": "Versi\u00f3n 2027.01.01.1 de SACFINPRO (SACFIN 19.4.126, SACFIN POS 2.0.175): el Asistente revisa por qu\u00e9 un comprobante no se autoriza en el SRI y dice c\u00f3mo corregirlo. Incluye todo lo de la 2026.12.31.3. Actualice primero la base del servidor, con los turnos de caja cerrados.",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.127-pos2.0.175/SACFIN_19.4.127_POS_2.0.175.zip",
+ "sha256": "3E17DED374F0149927E43309949C504407A156D2AF14199C94CA21279B9788C8",
+ "notes": "Versi\u00f3n 2027.01.01.2 de SACFINPRO (SACFIN 19.4.127, SACFIN POS 2.0.175): reportes con cabecera m\u00e1s ordenada y dashboard propio, cartera con el estado de los cheques a la fecha de corte y comparativo de ventas corregido. Incluye todo lo de la 2027.01.01.1. Actualice primero la base del servidor, con los turnos de caja cerrados.",
  "provider": "GitHub",
  "ftpUseTls": false,
- "filesVersion": "2027.01.01.1",
+ "filesVersion": "2027.01.01.2",
  "packages": [
   {
    "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/archivos_varios_C407417D3B98.zip",
