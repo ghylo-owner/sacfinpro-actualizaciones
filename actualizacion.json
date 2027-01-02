@@ -1,12 +1,12 @@
 {
- "version": "19.4.128",
- "posVersion": "2.0.175",
- "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.128-pos2.0.175/SACFIN_19.4.128_POS_2.0.175.zip",
- "sha256": "F187DDEAD069099837F0BB8C337D108C3901EB6C8809589C231FA52E6D7B2967",
- "notes": "Versi\u00f3n 2027.01.01.3 de SACFINPRO (SACFIN 19.4.128, SACFIN POS 2.0.175): agenda con el resumen de cada d\u00eda por tipo y CRM con el pron\u00f3stico sin ventas de fecha pasada. Incluye todo lo de la 2027.01.01.2. Actualice primero la base del servidor, con los turnos de caja cerrados.",
+ "version": "19.4.129",
+ "posVersion": "2.0.176",
+ "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.129-pos2.0.176/SACFIN_19.4.129_POS_2.0.176.zip",
+ "sha256": "76EFC3406631DEC56C37A9669D6B9286D8BE02225EC9F31F4CE309A3AB292396",
+ "notes": "Versi\u00f3n 2027.01.02.1 de SACFINPRO (SACFIN 19.4.129, SACFIN POS 2.0.176): los datos de la empresa se llenan desde la consulta del SRI y la ficha de bodega muestra su logo. Incluye todo lo de la 2027.01.01.3. Actualice primero la base del servidor, con los turnos de caja cerrados.",
  "provider": "GitHub",
  "ftpUseTls": false,
- "filesVersion": "2027.01.01.3",
+ "filesVersion": "2027.01.02.1",
  "packages": [
   {
    "zipUrl": "https://github.com/ghylo-owner/sacfinpro-actualizaciones/releases/download/v19.4.125-pos2.0.174/archivos_varios_C407417D3B98.zip",
